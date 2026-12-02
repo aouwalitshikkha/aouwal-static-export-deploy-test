@@ -10,7 +10,7 @@
 ## Posts
 
 - [Another Post for testing](http://localhost/w/another-post-for-testing/): Test another post for testing
-- [Deploy Check Post](http://localhost/w/deploy-check-post/): Second change so a newer publication appears in the history table.
+- [Deploy Check Post](http://localhost/w/deploy-check-post/): Updated body so the next export changes the deployed page.
 - [Harness post 1](http://localhost/w/harness-post-1/): Content for harness post 1.
 - [Harness post 2](http://localhost/w/harness-post-2/): Content for harness post 2.
 - [Static demo 13:25:46](http://localhost/w/harness-post-0/): Content for harness post 0.

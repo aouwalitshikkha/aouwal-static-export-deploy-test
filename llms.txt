@@ -9,6 +9,7 @@
 
 ## Posts
 
+- [Deploy Check Post](http://localhost/w/deploy-check-post/): This post was added to verify that a new page reaches the GitHub deployment.
 - [Harness post 1](http://localhost/w/harness-post-1/): Content for harness post 1.
 - [Harness post 2](http://localhost/w/harness-post-2/): Content for harness post 2.
 - [Static demo 13:25:46](http://localhost/w/harness-post-0/): Content for harness post 0.

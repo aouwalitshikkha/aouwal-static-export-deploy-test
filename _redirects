@@ -3,4 +3,3 @@
 /wp-login.php / 301
 /wp-admin/* / 301
 /xmlrpc.php / 301
-/wp-content/uploads/* /uploads/:splat 301

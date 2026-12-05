@@ -3,3 +3,8 @@
 /wp-login.php / 301
 /wp-admin/* / 301
 /xmlrpc.php / 301
+/wp-content/uploads/* /uploads/:splat 301
+
+# Imported from Redirection
+/harness-post-2/ /another-post-for-testing/ 301
+/harness-post-2 /another-post-for-testing/ 301

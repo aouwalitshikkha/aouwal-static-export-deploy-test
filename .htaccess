@@ -3,6 +3,18 @@
 DirectoryIndex index.html
 ErrorDocument 404 /w/404.html
 
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^wp-content/uploads/(.*)$ /w/uploads/$1 [R=301,L]
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Imported from Redirection
+  RewriteRule ^harness\-post\-2/?$ /another-post-for-testing/ [R=301,L]
+</IfModule>
+
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType text/css "access plus 30 days"
